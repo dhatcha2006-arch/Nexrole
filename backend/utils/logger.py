@@ -1,0 +1,9 @@
+import logging
+
+def get_logger(name='nexrole'):
+    logger = logging.getLogger(name)
+    if not logger.handlers:
+        handler = logging.StreamHandler()
+        logger.addHandler(handler)
+        logger.setLevel(logging.INFO)
+    return logger
