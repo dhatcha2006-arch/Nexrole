@@ -1,0 +1,3 @@
+@media (max-width: 768px) {
+  .table-responsive-wrap { overflow-x: auto; }
+}
